@@ -1,20 +1,13 @@
 # Statistical Analysis
 
-This repository contains a collection of statistical analyses and experiments I've worked on. It’s a space where I practice applying different statistical methods and models to various datasets.
+Focused notebooks on core statistical methods in R, mostly following *An Introduction to Statistical Learning* (ISLR) and Mendenhall's *Mathematical Statistics*.
 
-## What’s Inside
+| Notebook | Topic |
+|---|---|
+| [Simple linear regression](Simple_Linear_Regression_in_R.ipynb) | Fitting, inference, and diagnostic plots |
+| [Multiple linear regression](Multiple_Linear_Regression_in_R.ipynb) | Variable significance, model comparison |
+| [Validation and cross-validation](Validation_and_Cross_V_Practice.ipynb) | Validation set, LOOCV, k-fold for polynomial fits (`boot`) |
+| [Markov chains](Markov_Chain_Practice.ipynb) · [more](Markov_Chain_Giggles.ipynb) | Transition matrices, steady states, a toy hurricane-strength chain |
+| [Probability, chapter 2](MendenHall_Chapter_2.ipynb) | Set notation and probability foundations |
 
-- Scripts and notebooks exploring hypothesis testing, regression, data visualization, and other common statistical techniques.
-- Datasets (where allowed) or links to datasets used in the analyses.
-- Notes and comments to explain the approaches and results.
-
-## How to Use
-
-1. Clone this repository: https://github.com/jay10440/statistical-analysis.git
-2. Explore the scripts and notebooks using your preferred environment (e.g., Jupyter Notebook, RStudio, Python IDE).
-3. Run the code step-by-step to follow the analysis and visualize results.
-
-## Notes
-
-- This is a personal learning and experimentation space, so some projects may be rough or in progress.
-- I welcome feedback and suggestions if you want to reach out!
+Each notebook opens in Colab from the badge at its top.
